@@ -1,0 +1,96 @@
+- untuk merubah cursor panah ke tangan menggunakan atribut cursor:pointer; di css (default hanya tag a)
+
+- css: selector{proverty:value} || html: <tag atribut="value">
+
+- id # vs class . -> untuk css gunakan class dan untuk js gunakan id. class itu reusable bisa digunakan oleh beberapa elemen sedangkan id digunakan hanya untuk satu elemen untuk elemen atau fungsi spesifik.
+
+- css typography
+    - font dasar
+     -font-family (jenis huruf)
+        font-family: NamaFont, JenisFontFamily;
+        font-family: Arial, sans-serif; (ex)
+
+     -font-size (ukuran font)
+        satuan px atau rem/em
+        font-size: 16px; || font-size: 1.2rem; (ex)
+     
+     -font-weight (ketebalan font)
+        nilainya bisa normal, bold, atau angka dari 100 - 900
+        font-weight: bold; || font-weight: 700; (ex)
+     
+     -font-style (gaya font)
+        untuk membuat font miring, nilainya normal, italic
+        font-style: italic; (ex)
+
+    - properti spasi dan format teks
+     - line-height (tinggi baris/ spasi antar baris)
+        mengatur spasi vertikal
+        nilai yang sering angka desimal tanpa satuan atau px
+        ex: line-height: 1.6;
+    
+     - text-align (perataan teks)
+        mengatur rata kiri/tengah/kanan/kanan-kiri
+        nilai: left (default), center, right, justify.
+        ex: text-align: center;
+
+     - text-decoration (Dekorasi teks)
+        Memberikan garis pada teks, menghilangkan garis bawah pada link
+        Nilai: none, underline, line-through
+        Ex: text-decoration: none;
+    
+     - text-transform (Transformasi teks)
+        Mengubah huruf menjadi kapital atau huruf kecil semua secara otomatis
+        Nilai: uppercase, lowercase, capitalize
+        Ex: text-transform: uppercase;
+
+    - shorthand
+    Aturan Penulisan (Urutan):
+    font: font-style font-weight font-size line-height font-family;
+
+    (Catatan: font-size dan font-family wajib ada, sedangkan yang lainnya opsional).
+
+    Ex: 
+    .helloWorld p {
+    font: italic bold 16px/1.5 Arial, sans-serif;
+    }
+
+    - property baru: font-variant, letter-spacing dan font-stretch
+
+- css color
+ - background vs background-color
+
+- css box model
+ - struktur -> konten/padding/border/margin
+
+ - Q: 
+   Kenapa kotak membesar ketika menambah padding?
+   A: 
+   Secara default ukuran width yang diberikan pada sebuah elemen berarti memberikan ukuran untuk kontennya saja, jika lebarnya 200px lalu kita tambahkan padding kiri-kanan 20px maka ukuran kotak sekarang menjadi 240px sehingga lebar kotak terlihat melebar/memanjang.
+
+   SOLUSI: 
+   Tambahkan properti box-sizing: border-box;
+   properti ini akan memaksa ukuran elemen yang diberikan adalah ukuran total kotaknya harus tetap dengan yang diberikan, padding & border harus dimasukkan (mengikis ke dalam) bukan menambah ukuran ke luar.
+
+ - width vs max-width
+  - width -> lebarnya fix, jika ukuran kotaknya besar dimana di laptop tampak semua tetapi bisa jadi di hp akan tampil sebagian dan harus digeser untuk melihat fullnya
+  - max-width -> lebar maksimal, ukurannya fleksibel jika dibuka di hp akan menyusut tanpa terpotong.
+
+ - nilai padding/margin: 
+    - 1 nilai -> semua sisi
+    - 2 sisi -> vertikal horizontal
+    - 3 sisi -> atas horizontal bawah
+    - 4 sisi -> atas dst (searah jarum jam)
+
+ - auto -> auto membagi sisa ruang yang ada sehingga box berada di tengah.
+ - Q:
+   Margin dihitung berdasar body atau elemen di dekatnya?
+   A:
+   Berdasarkan parent atau elemen pembungkusnya atau elemen terdekat
+
+- auto di margin secara vertikal tidak akan sama dengan auto untuk margin horizontal, karena ukuran vertikal halaman web tidak statis seperti lebar halaman web. ketika nilai auto di berikan untuk margin vertikal maka browser akan membacanya sebagai 0px
+
+- margin collapse -> css tidak akan menambahkan margin-bottom dan margin-top antara dua buah section, css akan memilih nilai margin yang paling besar untuk ditampilkan
+
+- display: inline, block, inline-box; none, flex, grid.
+
+
